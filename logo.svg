@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="640" viewBox="0 0 640 640" role="img" aria-labelledby="title">
+<title id="title">SILVER TIENDA · Marketplace RD</title>
+<defs>
+  <linearGradient id="bg" x2=".8" y2="1"><stop stop-color="#15263f"/><stop offset="1" stop-color="#08121f"/></linearGradient>
+  <linearGradient id="silver" x2=".6" y2="1"><stop stop-color="#fff"/><stop offset=".5" stop-color="#e6eff7"/><stop offset="1" stop-color="#9eb7d0"/></linearGradient>
+  <linearGradient id="red" x2=".7" y2="1"><stop stop-color="#ff8276"/><stop offset="1" stop-color="#f5474c"/></linearGradient>
+</defs>
+<rect x="8" y="8" width="624" height="624" rx="123" fill="url(#bg)" stroke="#334964" stroke-width="8"/>
+<path d="M269 162v-21c0-31 22-53 51-53s51 22 51 53v21" fill="none" stroke="url(#silver)" stroke-width="13" stroke-linecap="round"/>
+<path d="M212 154h216l22 209a23 23 0 0 1-23 26H213a23 23 0 0 1-23-26Z" fill="#0d1b2c" stroke="url(#silver)" stroke-width="11" stroke-linejoin="round"/>
+<g fill="none" stroke="#a6bfd8" stroke-width="3.5" opacity=".28">
+ <path d="M209 193h222M211 347h218"/>
+ <path d="M320 213v114m-57-57h114"/><circle cx="320" cy="270" r="56"/>
+</g>
+<path d="m385 212-25 27c-10-10-23-16-39-16-15 0-25 7-25 16 0 10 12 15 35 22 24 8 37 18 37 37 0 26-24 44-57 44-29 0-54-11-70-29l25-25c11 13 27 21 46 21 14 0 24-6 24-15 0-9-11-14-34-21-25-8-38-20-38-39 0-25 24-44 57-44 27 0 47 9 64 22Z" fill="url(#silver)"/>
+<path d="m371 289 45-40h-25l-44 40z" fill="url(#red)"/>
+<g font-family="DejaVu Sans, sans-serif" text-anchor="middle" font-weight="800">
+ <text x="320" y="478" font-size="57" letter-spacing="3" fill="url(#silver)">SILVER <tspan fill="url(#red)">TIENDA</tspan></text>
+ <text x="320" y="531" font-size="23" letter-spacing="7" fill="#c1d3e5">MARKETPLACE RD</text>
+</g>
+<path d="M277 563h86" stroke="#ff6462" stroke-width="6" stroke-linecap="round"/>
+</svg>
